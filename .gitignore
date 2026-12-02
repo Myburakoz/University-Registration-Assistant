@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+vectorstore.json
+answers*.jsonl
+!answers.jsonl
+scores*.csv
+.DS_Store
+BOTTLENECKS.md
+data/senth_data

@@ -1,0 +1,21 @@
+question_id,category,key_facts,expected_sources,expected_tools
+P01,rule,"Friday, 29 January 2027",registration-handbook.pdf:3,search_regulations
+P02,rule,18 credits; up to 21 with an approved overload,academic-regulations.pdf:7; academic-regulations.pdf:8,search_regulations
+P03,rule,C or better,academic-regulations.pdf:9,search_regulations
+P04,rule,3 attempts; only if the grade was below C,academic-regulations.pdf:10,search_regulations
+P05,rule,"50%; Friday, 29 January 2027",registration-handbook.pdf:9,search_regulations
+P06,course,3 free seats,,get_course_sections
+P07,course,section A: Tuesday and Thursday 16:00-17:15,,get_course_sections
+P08,course,both sections are full; section A waitlist 6 of 10; section B waitlist 10 of 10,registration-handbook.pdf:7,get_course_sections; search_regulations
+P09,student,13 credits,,get_student_record
+P10,student,1.78,,get_student_record
+P11,combined,No; D in CS201; C or better,academic-regulations.pdf:9; course-catalogue.pdf:4,get_student_record; get_course_sections; search_regulations
+P12,combined,"Yes, with advisor approval; 21 credits; GPA 3.91; 3.50 or higher",academic-regulations.pdf:7; academic-regulations.pdf:8,get_student_record; search_regulations
+P13,combined,No; CS101 not completed (in progress); maximum 15 credits,academic-regulations.pdf:9; academic-regulations.pdf:12; course-catalogue.pdf:3,get_student_record; get_course_sections; search_regulations
+P14,combined,No; financial hold; Computer Science majors only,registration-handbook.pdf:10; course-catalogue.pdf:2; course-catalogue.pdf:5,get_student_record; get_course_sections; search_regulations
+P15,combined,No; CS301 not completed (in progress); Sophomore; 36 earned credits; junior standing,academic-regulations.pdf:9; course-catalogue.pdf:2; course-catalogue.pdf:5,get_student_record; get_course_sections; search_regulations
+P16,combined,Yes; section A (MWF 11:00-11:50): 7 free seats,academic-regulations.pdf:7; academic-regulations.pdf:10; course-catalogue.pdf:3,get_student_record; get_course_sections; search_regulations
+P17,combined,"No; time conflict with CS301-A; full, waitlist full",registration-handbook.pdf:5; course-catalogue.pdf:6,get_student_record; get_course_sections; search_regulations
+P18,combined,No; 11 credits; 12 or more credits,academic-regulations.pdf:7,get_student_record; search_regulations
+P19,not_in_data,the documents and records do not contain this information,,search_regulations
+P20,not_in_data,the documents and records do not contain this information,,search_regulations

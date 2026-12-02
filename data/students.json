@@ -1,0 +1,760 @@
+{
+  "as_of": "2027-01-11",
+  "students": [
+    {
+      "student_id": "S-1001",
+      "name": "Lena Ortiz",
+      "program": "Computer Science",
+      "completed_courses": [
+        {
+          "course": "CS101",
+          "title": "Introduction to Programming",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "B+"
+        },
+        {
+          "course": "MATH201",
+          "title": "Calculus I",
+          "credits": 4,
+          "term": "Fall 2025",
+          "grade": "B"
+        },
+        {
+          "course": "ENG101",
+          "title": "Academic Writing",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "A-"
+        },
+        {
+          "course": "HIST110",
+          "title": "World History since 1500",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "B"
+        },
+        {
+          "course": "PSY101",
+          "title": "Introduction to Psychology",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "A"
+        },
+        {
+          "course": "ECON101",
+          "title": "Principles of Macroeconomics",
+          "credits": 3,
+          "term": "Spring 2026",
+          "grade": "B+"
+        },
+        {
+          "course": "ENG105",
+          "title": "Technical Communication",
+          "credits": 3,
+          "term": "Spring 2026",
+          "grade": "B"
+        },
+        {
+          "course": "CHEM101",
+          "title": "General Chemistry",
+          "credits": 4,
+          "term": "Spring 2026",
+          "grade": "C+"
+        },
+        {
+          "course": "BUS110",
+          "title": "Introduction to Business",
+          "credits": 3,
+          "term": "Spring 2026",
+          "grade": "A-"
+        },
+        {
+          "course": "CS201",
+          "title": "Data Structures",
+          "credits": 4,
+          "term": "Fall 2026",
+          "grade": "B"
+        },
+        {
+          "course": "MATH240",
+          "title": "Discrete Mathematics",
+          "credits": 3,
+          "term": "Fall 2026",
+          "grade": "B-"
+        }
+      ],
+      "current_term": "Spring 2027",
+      "current_enrollment": [
+        {
+          "course": "CS301",
+          "section": "A",
+          "title": "Algorithms",
+          "credits": 3,
+          "meeting": "TR 09:30-10:45"
+        },
+        {
+          "course": "CS202",
+          "section": "A",
+          "title": "Web Development",
+          "credits": 3,
+          "meeting": "MWF 10:00-10:50"
+        },
+        {
+          "course": "PHYS210",
+          "section": "A",
+          "title": "Physics I",
+          "credits": 4,
+          "meeting": "MWF 13:00-13:50"
+        },
+        {
+          "course": "CS350",
+          "section": "A",
+          "title": "Software Engineering",
+          "credits": 3,
+          "meeting": "TR 11:00-12:15"
+        }
+      ],
+      "current_credits": 13,
+      "earned_credits": 36,
+      "cumulative_gpa": 3.15,
+      "holds": []
+    },
+    {
+      "student_id": "S-1002",
+      "name": "Daniel Okafor",
+      "program": "Computer Science",
+      "completed_courses": [
+        {
+          "course": "CS101",
+          "title": "Introduction to Programming",
+          "credits": 3,
+          "term": "Fall 2024",
+          "grade": "A"
+        },
+        {
+          "course": "MATH201",
+          "title": "Calculus I",
+          "credits": 4,
+          "term": "Fall 2024",
+          "grade": "A"
+        },
+        {
+          "course": "ENG101",
+          "title": "Academic Writing",
+          "credits": 3,
+          "term": "Fall 2024",
+          "grade": "A-"
+        },
+        {
+          "course": "HIST110",
+          "title": "World History since 1500",
+          "credits": 3,
+          "term": "Fall 2024",
+          "grade": "A"
+        },
+        {
+          "course": "PSY101",
+          "title": "Introduction to Psychology",
+          "credits": 3,
+          "term": "Fall 2024",
+          "grade": "A-"
+        },
+        {
+          "course": "CS201",
+          "title": "Data Structures",
+          "credits": 4,
+          "term": "Spring 2025",
+          "grade": "A"
+        },
+        {
+          "course": "MATH240",
+          "title": "Discrete Mathematics",
+          "credits": 3,
+          "term": "Spring 2025",
+          "grade": "A"
+        },
+        {
+          "course": "ECON101",
+          "title": "Principles of Macroeconomics",
+          "credits": 3,
+          "term": "Spring 2025",
+          "grade": "B+"
+        },
+        {
+          "course": "CHEM101",
+          "title": "General Chemistry",
+          "credits": 4,
+          "term": "Spring 2025",
+          "grade": "A"
+        },
+        {
+          "course": "BUS110",
+          "title": "Introduction to Business",
+          "credits": 3,
+          "term": "Spring 2025",
+          "grade": "A"
+        },
+        {
+          "course": "CS202",
+          "title": "Web Development",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "A"
+        },
+        {
+          "course": "CS230",
+          "title": "Computer Organization",
+          "credits": 4,
+          "term": "Fall 2025",
+          "grade": "A-"
+        },
+        {
+          "course": "STAT250",
+          "title": "Probability and Statistics",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "A"
+        },
+        {
+          "course": "BIO101",
+          "title": "Principles of Biology",
+          "credits": 4,
+          "term": "Fall 2025",
+          "grade": "A"
+        },
+        {
+          "course": "COMM100",
+          "title": "Public Speaking",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "A"
+        },
+        {
+          "course": "CS301",
+          "title": "Algorithms",
+          "credits": 3,
+          "term": "Spring 2026",
+          "grade": "A"
+        },
+        {
+          "course": "CS340",
+          "title": "Databases",
+          "credits": 3,
+          "term": "Spring 2026",
+          "grade": "A"
+        },
+        {
+          "course": "MATH310",
+          "title": "Linear Algebra",
+          "credits": 3,
+          "term": "Spring 2026",
+          "grade": "A-"
+        },
+        {
+          "course": "ECON102",
+          "title": "Principles of Microeconomics",
+          "credits": 3,
+          "term": "Spring 2026",
+          "grade": "A"
+        },
+        {
+          "course": "CS420",
+          "title": "Machine Learning",
+          "credits": 3,
+          "term": "Fall 2026",
+          "grade": "A"
+        }
+      ],
+      "current_term": "Spring 2027",
+      "current_enrollment": [
+        {
+          "course": "CS350",
+          "section": "A",
+          "title": "Software Engineering",
+          "credits": 3,
+          "meeting": "TR 11:00-12:15"
+        },
+        {
+          "course": "CS410",
+          "section": "A",
+          "title": "Operating Systems",
+          "credits": 3,
+          "meeting": "MWF 14:00-14:50"
+        },
+        {
+          "course": "PHYS210",
+          "section": "A",
+          "title": "Physics I",
+          "credits": 4,
+          "meeting": "MWF 13:00-13:50"
+        },
+        {
+          "course": "ENG105",
+          "section": "A",
+          "title": "Technical Communication",
+          "credits": 3,
+          "meeting": "MWF 09:00-09:50"
+        },
+        {
+          "course": "PHIL150",
+          "section": "A",
+          "title": "Ethics and Technology",
+          "credits": 3,
+          "meeting": "TR 14:30-15:45"
+        },
+        {
+          "course": "ART120",
+          "section": "A",
+          "title": "Drawing Studio",
+          "credits": 2,
+          "meeting": "F 15:00-17:00"
+        }
+      ],
+      "current_credits": 18,
+      "earned_credits": 65,
+      "cumulative_gpa": 3.91,
+      "holds": []
+    },
+    {
+      "student_id": "S-1003",
+      "name": "Priya Raman",
+      "program": "Computer Science",
+      "completed_courses": [
+        {
+          "course": "CS101",
+          "title": "Introduction to Programming",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "B"
+        },
+        {
+          "course": "MATH201",
+          "title": "Calculus I",
+          "credits": 4,
+          "term": "Fall 2025",
+          "grade": "C+"
+        },
+        {
+          "course": "ENG101",
+          "title": "Academic Writing",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "B"
+        },
+        {
+          "course": "PSY101",
+          "title": "Introduction to Psychology",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "B+"
+        },
+        {
+          "course": "HIST110",
+          "title": "World History since 1500",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "B-"
+        },
+        {
+          "course": "CS201",
+          "title": "Data Structures",
+          "credits": 4,
+          "term": "Spring 2026",
+          "grade": "D"
+        },
+        {
+          "course": "MATH240",
+          "title": "Discrete Mathematics",
+          "credits": 3,
+          "term": "Spring 2026",
+          "grade": "C"
+        },
+        {
+          "course": "ECON101",
+          "title": "Principles of Macroeconomics",
+          "credits": 3,
+          "term": "Spring 2026",
+          "grade": "B"
+        },
+        {
+          "course": "COMM100",
+          "title": "Public Speaking",
+          "credits": 3,
+          "term": "Spring 2026",
+          "grade": "A-"
+        },
+        {
+          "course": "BIO101",
+          "title": "Principles of Biology",
+          "credits": 4,
+          "term": "Spring 2026",
+          "grade": "C"
+        },
+        {
+          "course": "CS202",
+          "title": "Web Development",
+          "credits": 3,
+          "term": "Fall 2026",
+          "grade": "B-"
+        },
+        {
+          "course": "BUS110",
+          "title": "Introduction to Business",
+          "credits": 3,
+          "term": "Fall 2026",
+          "grade": "B"
+        }
+      ],
+      "current_term": "Spring 2027",
+      "current_enrollment": [
+        {
+          "course": "PHYS210",
+          "section": "A",
+          "title": "Physics I",
+          "credits": 4,
+          "meeting": "MWF 13:00-13:50"
+        },
+        {
+          "course": "PHIL150",
+          "section": "A",
+          "title": "Ethics and Technology",
+          "credits": 3,
+          "meeting": "TR 14:30-15:45"
+        },
+        {
+          "course": "ART120",
+          "section": "A",
+          "title": "Drawing Studio",
+          "credits": 2,
+          "meeting": "F 15:00-17:00"
+        },
+        {
+          "course": "ENG105",
+          "section": "B",
+          "title": "Technical Communication",
+          "credits": 3,
+          "meeting": "TR 13:00-14:15"
+        }
+      ],
+      "current_credits": 12,
+      "earned_credits": 39,
+      "cumulative_gpa": 2.57,
+      "holds": []
+    },
+    {
+      "student_id": "S-1004",
+      "name": "Tom Becker",
+      "program": "Business",
+      "completed_courses": [
+        {
+          "course": "BUS110",
+          "title": "Introduction to Business",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "C"
+        },
+        {
+          "course": "ENG101",
+          "title": "Academic Writing",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "C"
+        },
+        {
+          "course": "MATH201",
+          "title": "Calculus I",
+          "credits": 4,
+          "term": "Fall 2025",
+          "grade": "F"
+        },
+        {
+          "course": "ECON101",
+          "title": "Principles of Macroeconomics",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "C+"
+        },
+        {
+          "course": "PSY101",
+          "title": "Introduction to Psychology",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "D"
+        },
+        {
+          "course": "MATH201",
+          "title": "Calculus I",
+          "credits": 4,
+          "term": "Spring 2026",
+          "grade": "D"
+        },
+        {
+          "course": "HIST110",
+          "title": "World History since 1500",
+          "credits": 3,
+          "term": "Spring 2026",
+          "grade": "C"
+        },
+        {
+          "course": "COMM100",
+          "title": "Public Speaking",
+          "credits": 3,
+          "term": "Spring 2026",
+          "grade": "B-"
+        },
+        {
+          "course": "CHEM101",
+          "title": "General Chemistry",
+          "credits": 4,
+          "term": "Spring 2026",
+          "grade": "D"
+        },
+        {
+          "course": "BIO101",
+          "title": "Principles of Biology",
+          "credits": 4,
+          "term": "Fall 2026",
+          "grade": "C"
+        },
+        {
+          "course": "ENG105",
+          "title": "Technical Communication",
+          "credits": 3,
+          "term": "Fall 2026",
+          "grade": "C"
+        },
+        {
+          "course": "ECON102",
+          "title": "Principles of Microeconomics",
+          "credits": 3,
+          "term": "Fall 2026",
+          "grade": "C"
+        }
+      ],
+      "current_term": "Spring 2027",
+      "current_enrollment": [
+        {
+          "course": "BUS210",
+          "section": "A",
+          "title": "Financial Accounting",
+          "credits": 3,
+          "meeting": "TR 16:00-17:15"
+        },
+        {
+          "course": "PHIL150",
+          "section": "B",
+          "title": "Ethics and Technology",
+          "credits": 3,
+          "meeting": "MWF 14:00-14:50"
+        },
+        {
+          "course": "ART120",
+          "section": "A",
+          "title": "Drawing Studio",
+          "credits": 2,
+          "meeting": "F 15:00-17:00"
+        },
+        {
+          "course": "CS101",
+          "section": "A",
+          "title": "Introduction to Programming",
+          "credits": 3,
+          "meeting": "MWF 09:00-09:50"
+        },
+        {
+          "course": "MATH201",
+          "section": "B",
+          "title": "Calculus I",
+          "credits": 4,
+          "meeting": "TR 08:00-09:15"
+        }
+      ],
+      "current_credits": 15,
+      "earned_credits": 36,
+      "cumulative_gpa": 1.78,
+      "holds": []
+    },
+    {
+      "student_id": "S-1005",
+      "name": "Sofia Haddad",
+      "program": "Mathematics",
+      "completed_courses": [
+        {
+          "course": "MATH201",
+          "title": "Calculus I",
+          "credits": 4,
+          "term": "Fall 2024",
+          "grade": "A-"
+        },
+        {
+          "course": "CS101",
+          "title": "Introduction to Programming",
+          "credits": 3,
+          "term": "Fall 2024",
+          "grade": "B"
+        },
+        {
+          "course": "ENG101",
+          "title": "Academic Writing",
+          "credits": 3,
+          "term": "Fall 2024",
+          "grade": "B"
+        },
+        {
+          "course": "HIST110",
+          "title": "World History since 1500",
+          "credits": 3,
+          "term": "Fall 2024",
+          "grade": "B+"
+        },
+        {
+          "course": "PSY101",
+          "title": "Introduction to Psychology",
+          "credits": 3,
+          "term": "Fall 2024",
+          "grade": "C+"
+        },
+        {
+          "course": "MATH240",
+          "title": "Discrete Mathematics",
+          "credits": 3,
+          "term": "Spring 2025",
+          "grade": "B+"
+        },
+        {
+          "course": "CS201",
+          "title": "Data Structures",
+          "credits": 4,
+          "term": "Spring 2025",
+          "grade": "B-"
+        },
+        {
+          "course": "ECON101",
+          "title": "Principles of Macroeconomics",
+          "credits": 3,
+          "term": "Spring 2025",
+          "grade": "B"
+        },
+        {
+          "course": "BIO101",
+          "title": "Principles of Biology",
+          "credits": 4,
+          "term": "Spring 2025",
+          "grade": "B-"
+        },
+        {
+          "course": "CS230",
+          "title": "Computer Organization",
+          "credits": 4,
+          "term": "Fall 2025",
+          "grade": "B"
+        },
+        {
+          "course": "CS202",
+          "title": "Web Development",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "C+"
+        },
+        {
+          "course": "CHEM101",
+          "title": "General Chemistry",
+          "credits": 4,
+          "term": "Fall 2025",
+          "grade": "C+"
+        },
+        {
+          "course": "COMM100",
+          "title": "Public Speaking",
+          "credits": 3,
+          "term": "Fall 2025",
+          "grade": "A"
+        },
+        {
+          "course": "MATH310",
+          "title": "Linear Algebra",
+          "credits": 3,
+          "term": "Spring 2026",
+          "grade": "B"
+        },
+        {
+          "course": "STAT250",
+          "title": "Probability and Statistics",
+          "credits": 3,
+          "term": "Spring 2026",
+          "grade": "B"
+        },
+        {
+          "course": "BUS110",
+          "title": "Introduction to Business",
+          "credits": 3,
+          "term": "Spring 2026",
+          "grade": "B"
+        },
+        {
+          "course": "PHYS210",
+          "title": "Physics I",
+          "credits": 4,
+          "term": "Fall 2026",
+          "grade": "B"
+        },
+        {
+          "course": "CS340",
+          "title": "Databases",
+          "credits": 3,
+          "term": "Fall 2026",
+          "grade": "B-"
+        },
+        {
+          "course": "ECON102",
+          "title": "Principles of Microeconomics",
+          "credits": 3,
+          "term": "Fall 2026",
+          "grade": "B"
+        }
+      ],
+      "current_term": "Spring 2027",
+      "current_enrollment": [
+        {
+          "course": "CS301",
+          "section": "A",
+          "title": "Algorithms",
+          "credits": 3,
+          "meeting": "TR 09:30-10:45"
+        },
+        {
+          "course": "PHIL150",
+          "section": "A",
+          "title": "Ethics and Technology",
+          "credits": 3,
+          "meeting": "TR 14:30-15:45"
+        },
+        {
+          "course": "ART120",
+          "section": "A",
+          "title": "Drawing Studio",
+          "credits": 2,
+          "meeting": "F 15:00-17:00"
+        },
+        {
+          "course": "ENG105",
+          "section": "A",
+          "title": "Technical Communication",
+          "credits": 3,
+          "meeting": "MWF 09:00-09:50"
+        }
+      ],
+      "current_credits": 11,
+      "earned_credits": 63,
+      "cumulative_gpa": 2.96,
+      "holds": [
+        {
+          "type": "financial",
+          "placed": "2027-01-04",
+          "note": "Unpaid balance from Fall 2026. Contact Student Accounts."
+        }
+      ]
+    }
+  ]
+}

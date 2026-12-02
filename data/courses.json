@@ -1,0 +1,390 @@
+{
+  "term": "Spring 2027",
+  "as_of": "2027-01-11",
+  "courses": [
+    {
+      "code": "CS101",
+      "title": "Introduction to Programming",
+      "credits": 3,
+      "sections": [
+        {
+          "section": "A",
+          "days": "MWF",
+          "start": "09:00",
+          "end": "09:50",
+          "room": "Harbor Hall 110",
+          "instructor": "Dr. Elena Varga",
+          "capacity": 60,
+          "enrolled": 41,
+          "free_seats": 19,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        },
+        {
+          "section": "B",
+          "days": "TR",
+          "start": "11:00",
+          "end": "12:15",
+          "room": "Harbor Hall 110",
+          "instructor": "Dr. Elena Varga",
+          "capacity": 60,
+          "enrolled": 58,
+          "free_seats": 2,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        }
+      ]
+    },
+    {
+      "code": "CS201",
+      "title": "Data Structures",
+      "credits": 4,
+      "sections": [
+        {
+          "section": "A",
+          "days": "MWF",
+          "start": "11:00",
+          "end": "11:50",
+          "room": "Lighthouse 204",
+          "instructor": "Dr. Samuel Mensah",
+          "capacity": 40,
+          "enrolled": 33,
+          "free_seats": 7,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        },
+        {
+          "section": "B",
+          "days": "TR",
+          "start": "14:30",
+          "end": "15:45",
+          "room": "Lighthouse 204",
+          "instructor": "Dr. Samuel Mensah",
+          "capacity": 40,
+          "enrolled": 40,
+          "free_seats": 0,
+          "waitlisted": 3,
+          "waitlist_capacity": 10
+        }
+      ]
+    },
+    {
+      "code": "CS202",
+      "title": "Web Development",
+      "credits": 3,
+      "sections": [
+        {
+          "section": "A",
+          "days": "MWF",
+          "start": "10:00",
+          "end": "10:50",
+          "room": "Lighthouse 118",
+          "instructor": "Prof. Ines Duarte",
+          "capacity": 35,
+          "enrolled": 29,
+          "free_seats": 6,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        }
+      ]
+    },
+    {
+      "code": "CS301",
+      "title": "Algorithms",
+      "credits": 3,
+      "sections": [
+        {
+          "section": "A",
+          "days": "TR",
+          "start": "09:30",
+          "end": "10:45",
+          "room": "Lighthouse 220",
+          "instructor": "Dr. Kenji Mori",
+          "capacity": 30,
+          "enrolled": 27,
+          "free_seats": 3,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        },
+        {
+          "section": "B",
+          "days": "MWF",
+          "start": "13:00",
+          "end": "13:50",
+          "room": "Lighthouse 220",
+          "instructor": "Dr. Kenji Mori",
+          "capacity": 30,
+          "enrolled": 30,
+          "free_seats": 0,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        }
+      ]
+    },
+    {
+      "code": "CS350",
+      "title": "Software Engineering",
+      "credits": 3,
+      "sections": [
+        {
+          "section": "A",
+          "days": "TR",
+          "start": "11:00",
+          "end": "12:15",
+          "room": "Lighthouse 310",
+          "instructor": "Prof. Ruth Adeyemi",
+          "capacity": 25,
+          "enrolled": 18,
+          "free_seats": 7,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        }
+      ]
+    },
+    {
+      "code": "CS410",
+      "title": "Operating Systems",
+      "credits": 3,
+      "sections": [
+        {
+          "section": "A",
+          "days": "MWF",
+          "start": "14:00",
+          "end": "14:50",
+          "room": "Lighthouse 310",
+          "instructor": "Dr. Kenji Mori",
+          "capacity": 20,
+          "enrolled": 12,
+          "free_seats": 8,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        }
+      ]
+    },
+    {
+      "code": "MATH201",
+      "title": "Calculus I",
+      "credits": 4,
+      "sections": [
+        {
+          "section": "A",
+          "days": "MWF",
+          "start": "08:00",
+          "end": "08:50",
+          "room": "Quay Building 101",
+          "instructor": "Dr. Anna Lindqvist",
+          "capacity": 50,
+          "enrolled": 44,
+          "free_seats": 6,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        },
+        {
+          "section": "B",
+          "days": "TR",
+          "start": "08:00",
+          "end": "09:15",
+          "room": "Quay Building 101",
+          "instructor": "Dr. Marco Bellini",
+          "capacity": 50,
+          "enrolled": 37,
+          "free_seats": 13,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        }
+      ]
+    },
+    {
+      "code": "MATH240",
+      "title": "Discrete Mathematics",
+      "credits": 3,
+      "sections": [
+        {
+          "section": "A",
+          "days": "MWF",
+          "start": "10:00",
+          "end": "10:50",
+          "room": "Quay Building 205",
+          "instructor": "Dr. Marco Bellini",
+          "capacity": 35,
+          "enrolled": 30,
+          "free_seats": 5,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        },
+        {
+          "section": "B",
+          "days": "TR",
+          "start": "13:00",
+          "end": "14:15",
+          "room": "Quay Building 205",
+          "instructor": "Dr. Anna Lindqvist",
+          "capacity": 35,
+          "enrolled": 35,
+          "free_seats": 0,
+          "waitlisted": 2,
+          "waitlist_capacity": 10
+        }
+      ]
+    },
+    {
+      "code": "STAT250",
+      "title": "Probability and Statistics",
+      "credits": 3,
+      "sections": [
+        {
+          "section": "A",
+          "days": "TR",
+          "start": "09:30",
+          "end": "10:45",
+          "room": "Quay Building 210",
+          "instructor": "Dr. Joy Nakamura",
+          "capacity": 40,
+          "enrolled": 40,
+          "free_seats": 0,
+          "waitlisted": 6,
+          "waitlist_capacity": 10
+        },
+        {
+          "section": "B",
+          "days": "MWF",
+          "start": "15:00",
+          "end": "15:50",
+          "room": "Quay Building 210",
+          "instructor": "Dr. Joy Nakamura",
+          "capacity": 40,
+          "enrolled": 40,
+          "free_seats": 0,
+          "waitlisted": 10,
+          "waitlist_capacity": 10
+        }
+      ]
+    },
+    {
+      "code": "BUS210",
+      "title": "Financial Accounting",
+      "credits": 3,
+      "sections": [
+        {
+          "section": "A",
+          "days": "TR",
+          "start": "16:00",
+          "end": "17:15",
+          "room": "Anchor Hall 015",
+          "instructor": "Prof. Daniel Price",
+          "capacity": 45,
+          "enrolled": 20,
+          "free_seats": 25,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        }
+      ]
+    },
+    {
+      "code": "ENG105",
+      "title": "Technical Communication",
+      "credits": 3,
+      "sections": [
+        {
+          "section": "A",
+          "days": "MWF",
+          "start": "09:00",
+          "end": "09:50",
+          "room": "Anchor Hall 220",
+          "instructor": "Dr. Fiona Walsh",
+          "capacity": 30,
+          "enrolled": 26,
+          "free_seats": 4,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        },
+        {
+          "section": "B",
+          "days": "TR",
+          "start": "13:00",
+          "end": "14:15",
+          "room": "Anchor Hall 220",
+          "instructor": "Dr. Fiona Walsh",
+          "capacity": 30,
+          "enrolled": 30,
+          "free_seats": 0,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        }
+      ]
+    },
+    {
+      "code": "PHYS210",
+      "title": "Physics I",
+      "credits": 4,
+      "sections": [
+        {
+          "section": "A",
+          "days": "MWF",
+          "start": "13:00",
+          "end": "13:50",
+          "room": "Beacon Labs 001",
+          "instructor": "Dr. Omar Siddiqui",
+          "capacity": 48,
+          "enrolled": 45,
+          "free_seats": 3,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        }
+      ]
+    },
+    {
+      "code": "PHIL150",
+      "title": "Ethics and Technology",
+      "credits": 3,
+      "sections": [
+        {
+          "section": "A",
+          "days": "TR",
+          "start": "14:30",
+          "end": "15:45",
+          "room": "Anchor Hall 130",
+          "instructor": "Dr. Clara Hoffmann",
+          "capacity": 35,
+          "enrolled": 22,
+          "free_seats": 13,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        },
+        {
+          "section": "B",
+          "days": "MWF",
+          "start": "14:00",
+          "end": "14:50",
+          "room": "Anchor Hall 130",
+          "instructor": "Dr. Clara Hoffmann",
+          "capacity": 35,
+          "enrolled": 31,
+          "free_seats": 4,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        }
+      ]
+    },
+    {
+      "code": "ART120",
+      "title": "Drawing Studio",
+      "credits": 2,
+      "sections": [
+        {
+          "section": "A",
+          "days": "F",
+          "start": "15:00",
+          "end": "17:00",
+          "room": "Studio Building 2",
+          "instructor": "Prof. Leo Fontaine",
+          "capacity": 18,
+          "enrolled": 17,
+          "free_seats": 1,
+          "waitlisted": 0,
+          "waitlist_capacity": 10
+        }
+      ]
+    }
+  ]
+}
