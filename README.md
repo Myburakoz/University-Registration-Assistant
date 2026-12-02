@@ -1,7 +1,5 @@
 # Harbor University Registration Assistant
 
-**Demo video:** https://drive.google.com/drive/folders/11LT3XYuBt6BiRpRtOYS-RnRQcvU4WUNN?usp=sharing
-
 ## System Prompt
 
 Both chat mode and batch mode share `SYSTEM_PROMPT` in `assistant.py` and append their respective mode paragraph (`CHAT_MODE` or `BATCH_MODE`).
